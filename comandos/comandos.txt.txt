@@ -1,0 +1,32 @@
+sudo su -
+
+passwd root
+
+mkdir /departamentos
+
+touch /departamentos/guide.txt
+
+ls -l /departamentos > /departamentos/guide.txt
+
+chmod 644 /departamentos/guide.txt
+
+useradd ted
+passwd ted
+
+useradd barney
+passwd barney
+
+useradd marshall
+passwd marshall
+
+groupadd colaboradores
+
+usermod -aG colaboradores ted
+usermod -aG colaboradores barney
+usermod -aG colaboradores marshall
+
+groups ted
+groups barney
+groups marshall
+
+systemctl get-default
