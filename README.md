@@ -86,6 +86,23 @@ O relatório completo em PDF está disponível na pasta `relatorio`.
 
 ---
 
+# Competências Desenvolvidas
+
+- Administração Linux
+- AWS Academy
+- Amazon EC2
+- SSH
+- Gerenciamento de Usuários
+- Gerenciamento de Grupos
+- Permissões Linux
+- Sistema de Arquivos
+- Segurança de Acesso
+- Administração de Servidores
+
 # Conclusão
 
-A atividade permitiu aplicar conhecimentos de administração Linux em ambiente cloud utilizando AWS Academy e Amazon Linux 2023, envolvendo gerenciamento de arquivos, permissões, usuários, grupos e acesso remoto via SSH.
+A atividade permitiu aplicar conhecimentos de administração Linux em ambiente cloud utilizando AWS Academy e Amazon Linux 2023.
+
+Durante o laboratório foram realizadas tarefas de gerenciamento de usuários e grupos, configuração de permissões de arquivos, acesso remoto via SSH e administração básica do sistema operacional.
+
+Ao final da atividade foi possível validar o funcionamento do ambiente Linux em nuvem, consolidando práticas fundamentais de administração de servidores e segurança de acesso.
